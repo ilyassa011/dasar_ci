@@ -1,0 +1,20 @@
+CRITICAL - 2026-03-12 03:26:24 --> ArgumentCountError: Too few arguments to function App\Controllers\Barang::update(), 0 passed in C:\xampp\htdocs\XI_RPL2_ilyas_CI\system\CodeIgniter.php on line 951 and exactly 1 expected
+[Method: POST, Route: barang/update]
+in APPPATH\Controllers\Barang.php on line 71.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Barang->update()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Barang))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\XI_RPL2_ilyas_CI\\public\\index.php')
+CRITICAL - 2026-03-12 03:26:51 --> ArgumentCountError: Too few arguments to function App\Controllers\Barang::update(), 0 passed in C:\xampp\htdocs\XI_RPL2_ilyas_CI\system\CodeIgniter.php on line 951 and exactly 1 expected
+[Method: POST, Route: barang/update]
+in APPPATH\Controllers\Barang.php on line 71.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Barang->update()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Barang))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\XI_RPL2_ilyas_CI\\public\\index.php')

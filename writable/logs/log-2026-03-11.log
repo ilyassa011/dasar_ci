@@ -1,0 +1,30 @@
+CRITICAL - 2026-03-11 03:22:39 --> Error: Class "App\Model\Barang_model" not found
+[Method: GET, Route: barang]
+in APPPATH\Controllers\Barang.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Barang->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Barang))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\XI_RPL2_ilyas_CI\\public\\index.php')
+CRITICAL - 2026-03-11 03:24:48 --> Error: Class "App\Model\Barang_model" not found
+[Method: GET, Route: barang]
+in APPPATH\Controllers\Barang.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Barang->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Barang))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\XI_RPL2_ilyas_CI\\public\\index.php')
+CRITICAL - 2026-03-11 03:24:49 --> Error: Class "App\Model\Barang_model" not found
+[Method: GET, Route: barang]
+in APPPATH\Controllers\Barang.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Barang->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Barang))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\XI_RPL2_ilyas_CI\\public\\index.php')

@@ -1,0 +1,36 @@
+CRITICAL - 2026-03-06 04:06:40 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "halo view.php"
+[Method: GET, Route: halo]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('halo view.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('halo view', [], true)
+ 3 APPPATH\Controllers\halo.php(11): view('halo view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\halo->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\halo))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\XI_RPL2_ilyas_CI\\public\\index.php')
+CRITICAL - 2026-03-06 04:11:41 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "halo view.php"
+[Method: GET, Route: halo]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(226): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('halo view.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('halo view', [], true)
+ 3 APPPATH\Controllers\halo.php(11): view('halo view', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\halo->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\halo))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\XI_RPL2_ilyas_CI\\public\\index.php')
+CRITICAL - 2026-03-06 04:16:11 --> TypeError: App\Controllers\halo::index(): Return value must be of type string, none returned
+[Method: GET, Route: halo]
+in APPPATH\Controllers\halo.php on line 12.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\halo->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\halo))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\XI_RPL2_ilyas_CI\\public\\index.php')
